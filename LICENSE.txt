@@ -1,0 +1,96 @@
+Lisensi HOOT 0.5.3
+Hak cipta © 2026 Muhammad Nurhidayat
+
+Salam kenal dari Developer HOOT. Kamu boleh memanggilku Majesty,
+nama favoritku saat bermain game.
+
+Terima kasih sudah memberi HOOT tempat di desktopmu. Semoga HOOT bisa
+menemanimu menikmati lagu favorit, menjaga fokus, dan mengingatkanmu
+kapan waktunya istirahat.
+
+Dalam mengembangkan HOOT, aku juga bekerja bersama agen AI. Lewat
+proses yang sering disebut vibe coding, aku menjelaskan bagaimana
+sebuah fitur seharusnya bekerja. Agen AI membantu menerjemahkan ide
+itu menjadi kode, menguji hasilnya, dan memperbaiki bug.
+
+Kalau pernah terpikir, “Andai HOOT bisa begini…”, aku ingin dengar
+ceritamu.
+
+Boleh pakai HOOT di rumah dan di kantor?
+
+Boleh, gratis. Pemegang hak cipta memberikan izin non-eksklusif kepada
+perorangan, organisasi, dan badan usaha untuk mengunduh, memasang, dan
+menjalankan salinan resmi HOOT untuk keperluan pribadi maupun bisnis
+internal.
+
+Kalau kamu mengelola perangkat untuk tim, kamu juga boleh memasang
+HOOT di perangkat tersebut agar bisa dipakai anggota tim. Kamu boleh
+menyalin dokumentasi untuk mendukung penggunaan ini dan membuat cadangan
+yang diperlukan. Tetap sertakan keterangan hak cipta dan lisensi pada
+setiap salinan.
+
+Mau mengenalkan HOOT ke teman?
+
+Silakan bagikan tautan unduhan resmi HOOT. Dengan begitu, temanmu bisa
+langsung mendapatkan aplikasinya dari sumber resmi.
+
+Kapan perlu minta izin?
+
+Selama tindakan berikut belum diizinkan oleh lisensi ini atau hukum
+yang berlaku, mintalah izin tertulis dari pemegang hak cipta terlebih
+dahulu.
+
+• Menjual, menyewakan, memberikan sublisensi, membagikan ulang aplikasi,
+  atau menyertakan HOOT dalam produk atau layanan untuk pihak lain.
+• Menyalin atau memublikasikan kode sumber, mengubah aplikasi, melakukan
+  rekayasa balik, mendekompilasi, membongkar, atau membuat karya turunan
+  dari bagian HOOT yang dilindungi.
+• Menggunakan nama, logo, atau identitas HOOT sehingga suatu produk,
+  perubahan, atau layanan terkesan mendapat dukungan resmi dari
+  pemegang hak cipta.
+
+Mau ikut mengembangkan HOOT?
+
+Kamu bisa mulai dari hal kecil. Mungkin ada tombol yang sulit ditemukan,
+teks yang kurang jelas, atau ide supaya HOOT lebih nyaman dipakai. Kamu
+juga bisa membantu menguji fitur, menulis panduan, atau merancang
+tampilan baru.
+
+Kalau kamu ingin menyumbang kode, tunggu izin tertulis dari pemegang
+hak cipta sebelum mulai. Kita sepakati dulu secara tertulis bagian yang bisa
+kamu akses, bagaimana kontribusimu akan digunakan, dan bagaimana namamu
+dicantumkan. Ajakan ini tidak membuka akses umum ke repositori atau
+memberikan hak untuk mendistribusikan HOOT.
+
+Bagaimana cara menghubungi Developer HOOT?
+
+Buka bagian Masukan di situs resmi HOOT dan pilih Lainnya. Gunakan
+formulir itu hanya untuk meminta kontak privat. Kamu bisa menulis
+“Halo, aku ingin berbagi ide untuk HOOT. Boleh minta kontak untuk
+ngobrol lebih lanjut?”
+
+Simpan detailnya untuk percakapan privat. Jangan kirim informasi
+rahasia lewat formulir. Mengirim permintaan belum berarti mendapat izin.
+
+Apa saja yang tercakup dalam lisensi ini?
+
+Lisensi ini mencakup HOOT untuk Windows, termasuk berkas yang memakai nama sebelumnya,
+serta kode sumber, dokumentasi, dan aset asli HOOT sepanjang haknya
+berada pada Muhammad Nurhidayat. Hak yang tidak diberikan secara tegas
+tetap ada pada pemegang hak masing-masing. Data dan karya milikmu
+tetap milikmu.
+
+Font Inter menggunakan SIL Open Font License 1.1. Komponen pihak ketiga
+mengikuti lisensi masing-masing. Kamu bisa membaca Inter-LICENSE.txt
+dan THIRD-PARTY-NOTICES.txt di paket aplikasi. Di repositori, lisensi
+Inter ada di assets/Inter-LICENSE.txt.
+
+HOOT tersedia sebagaimana adanya. Sejauh diizinkan oleh hukum,
+pemegang hak cipta tidak menjamin HOOT akan selalu tersedia, bebas
+dari kesalahan, atau cocok untuk setiap kebutuhan. Hak dan kewajiban
+yang tidak dapat dikesampingkan menurut hukum tetap berlaku.
+
+Terima kasih sudah ikut membuat HOOT lebih nyaman dipakai.
+
+Muhammad Nurhidayat
+Developer HOOT
