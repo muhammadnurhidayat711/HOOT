@@ -1,8 +1,7 @@
-Lisensi HOOT 0.5.3
+Lisensi HOOT 0.5.4
 Hak cipta © 2026 Muhammad Nurhidayat
 
-Salam kenal dari Developer HOOT. Kamu boleh memanggilku Majesty,
-nama favoritku saat bermain game.
+Salam kenal dari Developer HOOT.
 
 Terima kasih sudah memberi HOOT tempat di desktopmu. Semoga HOOT bisa
 menemanimu menikmati lagu favorit, menjaga fokus, dan mengingatkanmu

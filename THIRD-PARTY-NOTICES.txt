@@ -1,5 +1,5 @@
 HOOT | Atribusi pihak ketiga untuk Windows x64
-Daftar ini mengikuti Cargo.lock HOOT 0.5.3 dan mencakup dependensi build.
+Daftar ini mengikuti Cargo.lock HOOT 0.5.4 dan mencakup dependensi build.
 Lisensi HOOT hanya berlaku untuk materi asli yang tercakup di dalamnya.
 
 Font Inter
